@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffb6d5">
+  <title>A Little Gift for Nermeen 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <main>
+    <section class="gate panel" id="gate">
+      <div class="tiny-flower">🌷</div>
+      <div class="big-heart">💗</div>
+      <p class="eyebrow">A LITTLE SURPRISE MADE JUST FOR YOU</p>
+      <h1>For You, <span>NERMEEN</span></h1>
+      <p class="muted">A tiny pink world with a message waiting inside.</p>
+      <label class="sr-only" for="password">Secret password</label>
+      <input id="password" type="password" placeholder="Enter the secret password" autocomplete="off">
+      <button class="primary" id="unlock">Unlock your gift <span>♡</span></button>
+      <p class="feedback" id="feedback" role="status"></p>
+      <p class="hint">Made with care, just for you ✨</p>
+    </section>
+
+    <section class="gift hidden" id="gift">
+      <header class="hero panel">
+        <div class="sparkle">✦　✧　✦</div>
+        <p class="eyebrow">A PAGE FULL OF LITTLE THOUGHTS</p>
+        <h1>Dear <span>NERMEEN</span> 💗</h1>
+        <p class="subtitle">A special little corner of the internet, made to bring you a smile.</p>
+        <div class="scroll-note">A little further… <span>↓</span></div>
+      </header>
+
+      <section class="letter panel">
+        <div class="letter-top">✿ &nbsp; A LETTER FOR YOU &nbsp; ✿</div>
+        <h2>To someone special 🌸</h2>
+        <div class="arabic" dir="rtl">
+          <p>نرمين، يمكن الكلام مهما طال مش هيقدر يوصف كل المعاني الحلوة اللي الواحد يحب يقولها، بس حبيت أعملك حاجة مختلفة، حاجة بسيطة تفضل ذكرى لطيفة وتفكرك إنك تستاهلي كل خير.</p>
+          <p>أتمنى أيامك تكون مليانة راحة وفرحة، وإن كل حلم نفسك تحققيه يقرب منك خطوة بخطوة. أتمنى تلاقي دايمًا سبب يخلّيكي تبتسمي، وناس تقدّر وجودك، ولحظات حلوة تفضلي فاكرها.</p>
+          <p>خليكي دايمًا واثقة في نفسك، وفخورة بكل خطوة بتاخديها، حتى لو كانت صغيرة. ومهما كان اليوم طويل أو صعب، افتكري إن بكرة فرصة جديدة وبداية لحاجة أجمل.</p>
+          <p>اخترت اللون البينك والورد والقلوب عشان تبقى الصفحة مبهجة زي الهدية اللي نفسي توصلك. كل تفصيلة هنا معمولة عشان ترسم ابتسامة على وشك.</p>
+          <p class="closing">أتمنى لكِ أيامًا جميلة تشبه قلبك، وابتسامة ما تغيبش. 💗</p>
+        </div>
+        <div class="signature">With warm wishes, always ♡</div>
+      </section>
+
+      <section class="section-heading">
+        <p class="eyebrow">A LITTLE GALLERY</p>
+        <h2>Flowers & sweet moments 🌷</h2>
+        <p>Some pink things to brighten your day.</p>
+      </section>
+
+      <section class="gallery">
+        <article class="photo-card">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=85" alt="A soft pastel bouquet of flowers">
+          <div><h3>Flowers for you</h3><p>A little beauty for your day.</p></div>
+        </article>
+        <article class="photo-card">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=85" alt="Two people sharing a warm moment">
+          <div><h3>Sweet moments</h3><p>Keep the lovely memories close.</p></div>
+        </article>
+        <article class="photo-card">
+          <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=900&q=85" alt="Pink roses">
+          <div><h3>Just because</h3><p>Because little surprises matter.</p></div>
+        </article>
+      </section>
+
+      <section class="surprise panel">
+        <div class="envelope" aria-hidden="true">💌</div>
+        <p class="eyebrow">ONE MORE LITTLE SURPRISE</p>
+        <h2>A secret note for you</h2>
+        <p class="muted">Tap the button to open your little letter.</p>
+        <button class="primary" id="open-note">Open your note 💗</button>
+        <div class="secret-note hidden" id="secret-note" dir="rtl">
+          <h3>يا نرمين 🌷</h3>
+          <p>أتمنى تفضلي دايمًا محاطة بالحاجات اللي بتحبيها، وتلاقي في كل يوم سبب جديد للضحك والفرحة. خليكي على طبيعتك، وافتكري إنك تستاهلي الاحترام والتقدير وكل حاجة جميلة.</p>
+          <p class="note-end">Keep shining ✨</p>
+        </div>
+      </section>
+
+      <footer>Made with care for <strong>NERMEEN</strong> 💗 <span>✿</span></footer>
+    </section>
+  </main>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
